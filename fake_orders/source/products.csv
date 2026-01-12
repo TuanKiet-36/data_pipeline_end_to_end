@@ -1,0 +1,50 @@
+﻿product_id,product_name,category,price
+1,iPhone 15 Pro,Điện thoại,29990000
+2,iPhone 15,Điện thoại,22990000
+3,iPhone 14,Điện thoại,18990000
+4,Samsung Galaxy S25 Ultra,Điện thoại,31990000
+5,Samsung Galaxy S25+,Điện thoại,25990000
+6,Samsung Galaxy A54,Điện thoại,8990000
+7,OPPO Find X8 Pro,Điện thoại,26990000
+8,OPPO Find X8,Điện thoại,21990000
+9,Xiaomi 13T Pro,Điện thoại,14990000
+10,Google Pixel 8,Điện thoại,16990000
+11,MacBook Pro 14 M3,Laptop,44990000
+12,MacBook Air M2,Laptop,27990000
+13,Dell XPS 13,Laptop,38990000
+14,HP Spectre x360,Laptop,35990000
+15,ASUS ROG Strix G16,Laptop,32990000
+16,Lenovo ThinkPad X1 Carbon,Laptop,41990000
+17,iPad Pro 11,Tablet,28990000
+18,iPad Air,Tablet,17990000
+19,Samsung Galaxy Tab S9,Tablet,20990000
+20,Lenovo Tab M10,Tablet,5990000
+21,OPPO Pad Air,Tablet,6990000
+22,Apple Watch Series 9,Smartwatch,10990000
+23,Apple Watch SE,Smartwatch,6990000
+24,Samsung Galaxy Watch 6,Smartwatch,7990000
+25,Samsung Galaxy Watch 5 Pro,Smartwatch,9990000
+26,Xiaomi Watch S4,Smartwatch,3990000
+27,Amazfit T-Rex 3 Pro,Smartwatch,6990000
+28,AirPods Pro Gen 2,Tai nghe,6190000
+29,Samsung Galaxy Buds2 Pro,Tai nghe,4490000
+30,Sony WH-1000XM5,Tai nghe,8990000
+31,Anker Soundcore Life Q30,Tai nghe,2290000
+32,Sạc không dây Apple MagSafe,Phụ kiện,1290000
+33,Cáp USB-C Anker,Phụ kiện,390000
+34,Ốp lưng iPhone 15 Pro,Phụ kiện,490000
+35,Pin dự phòng 20000mAh,Phụ kiện,790000
+36,Chuột Logitech MX Master 3,Phụ kiện,2390000
+37,Bàn phím cơ AKKO 3084,Phụ kiện,1890000
+38,Hub USB-C 7in1,Phụ kiện,1290000
+39,Thẻ nhớ microSD 128GB,Phụ kiện,390000
+40,Loa JBL Charge 5,Thiết bị âm thanh,3990000
+41,Loa Sony SRS-XB43,Thiết bị âm thanh,5990000
+42,Router TP-Link AX3000,Thiết bị mạng,1990000
+43,PlayStation 5,Thiết bị gaming,13990000
+44,Xbox Series X,Thiết bị gaming,13490000
+45,GoPro HERO12,Camera,10990000
+46,Canon EOS M50 Mark II,Camera,15990000
+47,Insta360 ONE X2,Camera,9990000
+48,Camera Imou,Nhà thông minh,890000
+49,Echo Dot Gen 4,Nhà thông minh,1290000

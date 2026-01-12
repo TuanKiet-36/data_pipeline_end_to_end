@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# VSCode
+.vscode/
+
+# Airflow
+airflow/logs/
+airflow/airflow.cfg
+airflow/airflow.db
+
+# Docker volumes & logs
+docker/data/
+docker/logs/
+docker/volumes/
+
+# Spark
+spark-warehouse/
+derby.log
+
+# Kafka
+kafka_app/**/__pycache__/
+
+# Data folders (data không nên push lên GitHub)
+data/raw/
+data/report/
+data/transformed/
+data/fake_orders/
+
+

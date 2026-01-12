@@ -1,0 +1,40 @@
+services:
+  oltp:
+    image: postgres:16
+    container_name: oltp
+    restart: always
+    environment:
+      POSTGRES_USER: oltp
+      POSTGRES_PASSWORD: oltp
+      POSTGRES_DB: mydb
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./OLTP/init:/docker-entrypoint-initdb.d
+      - pgdata_oltp:/var/lib/postgresql/data
+
+  ods:
+    image: postgres:16
+    container_name: ods
+    restart: always
+    environment:
+      POSTGRES_USER: ods
+      POSTGRES_PASSWORD: ods
+      POSTGRES_DB: mydb
+    ports:
+      - "5434:5432"
+    volumes:
+      - ./ODS/init:/docker-entrypoint-initdb.d
+      - pgdata_ods:/var/lib/postgresql/data
+  
+  init_ods:
+    build: .
+    container_name: init_ods
+    volumes:
+      - ./ODS:/opt/ODS
+    working_dir: /opt
+    command: python -m ODS.init.add_date_key
+
+volumes:
+  pgdata_oltp:
+  pgdata_ods:
