@@ -1,4 +1,16 @@
-# Real-time Data Pipeline & Data Warehouse for E-commerce Platform
+# 🚀 Real-time Data Pipeline & Data Warehouse for E-commerce Platform
+
+This project simulates an **end-to-end Data Pipeline** for an e-commerce platform, including:
+
+- Synthetic OLTP data generation  
+- Real-time processing with Kafka (Producers & Consumers)  
+- Multi-layer Data Lake architecture  
+- ETL/ELT using Apache Spark  
+- Pipeline orchestration with Airflow (daily schedule)  
+- Loading data into ClickHouse Data Warehouse (Star Schema)  
+- Fully containerized using Docker Compose
+
+---
 ## 1. Fake_orders
 - Generates synthetic OLTP-style transaction data.  
 - A sample fake order looks like:
