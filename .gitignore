@@ -26,7 +26,7 @@ derby.log
 # Kafka
 kafka_app/**/__pycache__/
 
-# Data folders (data không nên push lên GitHub)
+# Data folders
 data/raw/
 data/report/
 data/transformed/
