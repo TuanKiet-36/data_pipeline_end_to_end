@@ -154,7 +154,7 @@ This schema is optimized for analytics workloads in ClickHouse.
 
 ## 11. How To Run
 - Create your ClickHouse and create schema likes ODS in file ODS/init/init.sql
-- Access file /airflow/plugins/config.py and set your JDBC,User,PassWord ClickHouse
+- Access file /airflow/plugins/config.py and set your JDBC, User, PassWord of ClickHouse
 ### Fisrt Run:
 ```text
 docker compose -f docker-compose-sql.yaml up -d
